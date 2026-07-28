@@ -1,4 +1,4 @@
-<img width="960" height="540" alt="Executive Overview" src="https://github.com/user-attachments/assets/052cc9a2-8948-456e-9e82-a8705910b788" /># FinTrust-AI-Loan-Approval-Credit-Risk-Analytics
+# FinTrust-AI-Loan-Approval-Credit-Risk-Analytics
 End-to-End Loan Approval &amp; Credit Risk Analytics Platform using SQL, Python, Machine Learning, Streamlit, and Power BI.
 
 
